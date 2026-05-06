@@ -635,7 +635,35 @@ When iterating through all elements of a collection for processing, and simplici
 ```
 
 **Switch Condition**
+```cs
+using System;
 
+class Program { 
+
+    static void Main() {
+
+        int choice = 2;
+
+        switch(choice)
+        {
+            case 1:
+                Console.WriteLine("choice is 1");
+                break;
+            case 2:
+                Console.WriteLine("choice is 2");
+                break;
+            case 3: 
+                Console.WriteLine("choice is 3");
+                break;
+            default: 
+                Console.WriteLine("choice is not 1, 2 or 3");
+                break;
+        }
+        Console.ReadKey();
+
+    }
+}
+```
 
 
 
